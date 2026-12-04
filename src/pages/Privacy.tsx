@@ -62,7 +62,7 @@ function Privacy() {
 
               <div className="impressum__block">
                 <h2>Wer wir sind</h2>
-                <p>expose.u GbR: Studio für Fotografie und Videodokumentation mit Sitz in Berlin, Deutschland.</p>
+                <p>expose.u GbR: Studio für kunstorientierte Foto und Videodokumentation mit Sitz in Berlin, Deutschland.</p>
                 <p>Kontakt: <a href="mailto:hello@expose-u.com">hello@expose-u.com</a></p>
               </div>
 
@@ -128,7 +128,7 @@ function Privacy() {
 
               <div className="impressum__block">
                 <h2>Who we are</h2>
-                <p>expose.u GbR: photography and video documentation studio based in Berlin, Germany.</p>
+                <p>expose.u GbR: art-first photo and video documentation studio based in Berlin, Germany.</p>
                 <p>Contact: <a href="mailto:hello@expose-u.com">hello@expose-u.com</a></p>
               </div>
 

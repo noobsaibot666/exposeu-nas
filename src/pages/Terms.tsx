@@ -57,7 +57,7 @@ function Terms() {
 
           <div className="impressum__block">
             <h2>Website ownership</h2>
-            <p>This website is owned and operated by expose.u GbR, a photography and video documentation studio based in Berlin, Germany.</p>
+            <p>This website is owned and operated by expose.u GbR, an art-first photo and video documentation studio based in Berlin, Germany.</p>
           </div>
 
           <div className="impressum__block">
