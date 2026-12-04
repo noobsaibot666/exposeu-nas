@@ -39,6 +39,20 @@
   "proofStrip": ["Viele dokumentierte Events", "Konzerte · Ausstellungen · Dance Sessions", "Künstler, Venues & Agenturen", "Europa"],
   "videos": [
     {
+      "id": "silent-green",
+      "title": "Silent Green Kulturquartier",
+      "description": "Case Study bereit zum Projektabschluss: Architektur Stills und Walkthrough Film aus der Betonhalle Berlin.",
+      "context": "Silent Green Kulturquartier, Betonhalle Berlin",
+      "outcome": "Case Study Stills + Walkthrough Film, bereit bei Übergabe",
+      "tag": "Case Study",
+      "story": [
+        "Das Projekt: Das Silent Green Kulturquartier brauchte Dokumentation für eine temporäre Produktion in der Berliner Betonhalle, die über den Eröffnungsabend hinaus Bestand hat. Sobald der Raum wieder leer ist, bleiben Atmosphäre, Besucherfluss und Gestaltung nur in dem erhalten, was vor Ort aufgenommen wurde.",
+        "Was wir produziert haben: In einem kompakten Termin mit kleinem Team entstanden Architektur und Raumstills sowie ein präziser Walkthrough Film, sortiert nach Raum, Lichtstimmung und Schlüsselmomenten und sauber benannt übergeben.",
+        "Das Ergebnis: Fertige Dokumentation bei Projektabschluss für das eigene Studio Portfolio, Partner und Förderberichte, Presseversand und Award Einreichungen, damit direkt nach Projektende belastbares Material vorliegt."
+      ],
+      "highlight": "Case Study bereit zum Projektabschluss: Architektur Stills, Walkthrough Film und Presseauswahl direkt bei Übergabe."
+    },
+    {
       "id": "metaxy",
       "title": "Metaxy",
       "description": "Eine immersive Tanzperformance von Leonis Works, choreografiert von Renato De Leon.",

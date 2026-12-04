@@ -39,6 +39,20 @@
   "proofStrip": ["Many events documented", "Concerts · Exhibitions · Dance Sessions", "Artists, venues & agencies", "Europe"],
   "videos": [
     {
+      "id": "silent-green",
+      "title": "Silent Green Kulturquartier",
+      "description": "Case study ready at project close: architectural stills and walkthrough film from Berlin’s Betonhalle.",
+      "context": "Silent Green Kulturquartier, Betonhalle Berlin",
+      "outcome": "Case study stills + walkthrough film, ready at handover",
+      "tag": "Case Study",
+      "story": [
+        "The project: Silent Green Kulturquartier needed documentation for a temporary production in Berlin's Betonhalle that could live beyond opening night. Once the room was cleared, the spatial atmosphere, audience experience and visual design would only exist in what was captured on site.",
+        "What we made: Working in one pass with a small crew, we delivered architectural and spatial stills alongside a concise walkthrough film, sequenced by room, light and key moments, and organised in named folders ready at project close.",
+        "The result: Documentation ready at handover for portfolio case studies, partner and sponsor reporting, press distribution and award submissions, so the studio behind the work had finished proof the moment the project closed."
+      ],
+      "highlight": "Case study ready when the project closes: architectural stills, walkthrough film and press selects delivered at handover."
+    },
+    {
       "id": "metaxy",
       "title": "Metaxy",
       "description": "An immersive dance performance by Leonis Works, choreographed by Renato De Leon.",

@@ -434,4 +434,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/projects/gleo-silent-green"/>
   </url>
 
+  <url>
+    <loc>https://expose-u.com/projects/silent-green</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/projects/silent-green"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/projects/silent-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/projects/silent-green"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/de/projects/silent-green</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/projects/silent-green"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/projects/silent-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/projects/silent-green"/>
+  </url>
+
 </urlset>
