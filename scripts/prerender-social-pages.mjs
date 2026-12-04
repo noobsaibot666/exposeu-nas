@@ -496,6 +496,44 @@ for (const bundle of [enBundle, deBundle]) {
     })
   }
 
+  // 3 Package pages
+  for (const [pkgSlug, metaKey, serviceSlug] of [
+    ['collector-sales-kit', 'collectorSalesKit', 'exhibition-gallery'],
+    ['funder-sponsor-report-pack', 'funderSponsorReportPack', 'exhibition-gallery'],
+    ['case-study-awards-pack', 'caseStudyAwardsPack', 'brand-agency'],
+  ]) {
+    const pkgMeta = common.meta.packages[metaKey]
+    const pkgCopy = bundle.services.packages[pkgSlug]
+    const shared = bundle.services.shared
+    const bodyHtml = [
+      '<section>',
+      `  <p>${escapeHtml(pkgCopy.title)}</p>`,
+      `  <h1>${escapeHtml(pkgCopy.heroCopy)}</h1>`,
+      `  <p>${escapeHtml(pkgCopy.detail)}</p>`,
+      `  <p>${escapeHtml(pkgCopy.socialProof)}</p>`,
+      `  <a href="${locPath(bundle.locale, `/contact?service=${serviceSlug}&package=${pkgSlug}`)}">${escapeHtml(pkgCopy.footerCtaLabel)}</a>`,
+      '</section>',
+      '<section>',
+      `  <p>${escapeHtml(shared.whatYouGet)}</p>`,
+      `  <h2>${escapeHtml(pkgCopy.galleryTitle)}</h2>`,
+      `  <p>${escapeHtml(pkgCopy.galleryCopy)}</p>`,
+      ...(pkgCopy.gallery || []).map((item) => `  <div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.subtitle)}</p></div>`),
+      '</section>',
+      '<section>',
+      `  <p>${escapeHtml(shared.idealFor)}</p>`,
+      `  <p>${escapeHtml(pkgCopy.extraGalleryCopy)}</p>`,
+      ...(pkgCopy.extraGallery || []).map((item) => `  <div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.subtitle)}</p></div>`),
+      '</section>',
+    ].join('\n')
+    await writePage(`${prefix}/packages/${pkgSlug}`, bundle, {
+      title: pkgMeta.title,
+      description: pkgMeta.description,
+      imageKey: `service-${serviceSlug}`,
+      imageSource: serviceImages[serviceSlug],
+      bodyHtml,
+    })
+  }
+
   // Project detail pages
   for (const project of portfolio.videos) {
     const imageSource = projectImages[project.id]

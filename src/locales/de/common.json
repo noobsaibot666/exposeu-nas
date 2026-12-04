@@ -122,6 +122,20 @@
         "title": "Brand & Agentur Foto und Film Berlin | expose.u",
         "description": "Case Study bereit, wenn das Projekt endet. Award-Film, Stills und Kunden-Recap für Studios und Agenturen in Berlin."
       }
+    },
+    "packages": {
+      "collectorSalesKit": {
+        "title": "Collector Sales Kit für Galerien Berlin | expose.u",
+        "description": "Verkaufen über die Eröffnung hinaus. Einzelwerk-Stills, ein Walkthrough und ein Künstlerfilm für Viewing Room und Sammler-E-Mails."
+      },
+      "funderSponsorReportPack": {
+        "title": "Funder & Sponsor Report Pack Berlin | expose.u",
+        "description": "Ein Shooting abgestimmt auf Förder- und Sponsoring-Anforderungen, mit beschrifteter Auswahl und einem Recap-Film."
+      },
+      "caseStudyAwardsPack": {
+        "title": "Case Study & Awards Pack Berlin | expose.u",
+        "description": "Case Study fertig zum Projektabschluss. Ein Case-Film im Award-Format, die besten Stills und ein Kunden-Recap."
+      }
     }
   }
 }

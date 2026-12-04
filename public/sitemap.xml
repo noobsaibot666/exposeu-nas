@@ -452,4 +452,58 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/projects/silent-green"/>
   </url>
 
+  <url>
+    <loc>https://expose-u.com/packages/collector-sales-kit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/collector-sales-kit"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/collector-sales-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/collector-sales-kit"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/de/packages/collector-sales-kit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/collector-sales-kit"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/collector-sales-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/collector-sales-kit"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/packages/funder-sponsor-report-pack</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/funder-sponsor-report-pack"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/funder-sponsor-report-pack"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/funder-sponsor-report-pack"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/de/packages/funder-sponsor-report-pack</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/funder-sponsor-report-pack"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/funder-sponsor-report-pack"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/funder-sponsor-report-pack"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/packages/case-study-awards-pack</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/case-study-awards-pack"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/case-study-awards-pack"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/case-study-awards-pack"/>
+  </url>
+
+  <url>
+    <loc>https://expose-u.com/de/packages/case-study-awards-pack</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expose-u.com/packages/case-study-awards-pack"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://expose-u.com/de/packages/case-study-awards-pack"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expose-u.com/packages/case-study-awards-pack"/>
+  </url>
+
 </urlset>

@@ -40,6 +40,7 @@ const PhotoConsent = lazyWithReload(() => import('./pages/PhotoConsent'))
 const Terms = lazyWithReload(() => import('./pages/Terms'))
 const DataDeletion = lazyWithReload(() => import('./pages/DataDeletion'))
 const ProjectDetail = lazyWithReload(() => import('./pages/ProjectDetail'))
+const PackagePage = lazyWithReload(() => import('./pages/PackagePage'))
 
 // Resets scroll on navigation *before* the incoming page's own layout effects
 // run: React runs layout effects for earlier siblings first, and this sits
@@ -208,6 +209,12 @@ function App() {
             <Route path="/de/services/artist-sessions" element={<ArtistSessions />} />
             <Route path="/services/brand-agency" element={<BrandAgency />} />
             <Route path="/de/services/brand-agency" element={<BrandAgency />} />
+            <Route path="/packages/collector-sales-kit" element={<PackagePage />} />
+            <Route path="/de/packages/collector-sales-kit" element={<PackagePage />} />
+            <Route path="/packages/funder-sponsor-report-pack" element={<PackagePage />} />
+            <Route path="/de/packages/funder-sponsor-report-pack" element={<PackagePage />} />
+            <Route path="/packages/case-study-awards-pack" element={<PackagePage />} />
+            <Route path="/de/packages/case-study-awards-pack" element={<PackagePage />} />
             <Route path="/services/performance" element={<Navigate to="/services/concerts-events" replace />} />
             <Route path="/de/services/performance" element={<Navigate to="/de/services/concerts-events" replace />} />
             <Route path="/services/gallery-stories" element={<Navigate to="/services/exhibition-gallery" replace />} />

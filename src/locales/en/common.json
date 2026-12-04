@@ -122,6 +122,20 @@
         "title": "Brand & Agency Photo and Film Berlin | expose.u",
         "description": "Case study ready when the project closes. Award-format film, stills and client recap for studios and agencies in Berlin."
       }
+    },
+    "packages": {
+      "collectorSalesKit": {
+        "title": "Collector Sales Kit for Galleries Berlin | expose.u",
+        "description": "Sell beyond the opening. Per-work stills, a walkthrough and an artist film for your viewing room and collector emails."
+      },
+      "funderSponsorReportPack": {
+        "title": "Funder & Sponsor Report Pack Berlin | expose.u",
+        "description": "A shoot planned around grant and sponsor requirements, with captioned selects and a recap film for museums and institutions."
+      },
+      "caseStudyAwardsPack": {
+        "title": "Case Study & Awards Pack Berlin | expose.u",
+        "description": "Case study ready when the project closes. An award-format case film, the best stills and a client recap for studios and agencies."
+      }
     }
   }
 }

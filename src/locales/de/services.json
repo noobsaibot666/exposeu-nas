@@ -17,6 +17,92 @@
     "artist-musician": "Künstler- und Musikerdokumentation",
     "artist-musician-short": "Künstler & Musiker"
   },
+  "packages": {
+    "collector-sales-kit": {
+      "title": "Collector Sales Kit",
+      "heroCopy": "Verkaufen über die Eröffnung hinaus.",
+      "detail": "Einzelwerk Stills, ein Walkthrough und ein Künstlerfilm für Viewing Room und Sammler E Mails.",
+      "socialProof": "Dokumentiert im Silent Green, Liquidrom und VOO Space. Laufende Partnerschaft mit Leonis Works.",
+      "ctaText": "Lass uns dein Collector Sales Kit vorbereiten.",
+      "footerCtaLabel": "Collector Sales Kit anfragen",
+      "galleryTitle": "Was enthalten ist.",
+      "galleryCopy": "Für Galerien, die direkt nach der Eröffnung fertige Verkaufsassets brauchen.",
+      "gallery": [
+        { "title": "Einzelwerk Stills", "subtitle": "Saubere Aufnahmen einzelner Arbeiten und Raumansichten für Viewing Rooms." },
+        { "title": "Ausstellungs Walkthrough", "subtitle": "Geführte Raumsequenz für Maßstab, Sichtachsen und kuratorischen Fluss." },
+        { "title": "Künstlerfilm", "subtitle": "Kurzes Interview oder Studio Statement für Sammler E Mails und Social Media." },
+        { "title": "Pressefähige Delivery", "subtitle": "Benannte Ordner nach Werk, Ansicht und Nutzung für den direkten Versand." }
+      ],
+      "extraGalleryCopy": "Für Galerien und kuratorische Teams, die über die Vernissage hinaus verkaufen.",
+      "extraGallery": [
+        { "title": "Kommerzielle Galerien", "subtitle": "Viewing Room Stills und Sammler Assets, geliefert solange das Interesse hoch ist." },
+        { "title": "Einzel und Gruppenausstellungen", "subtitle": "Alle Schlüsselwerke und Raumansichten in einem organisierten Durchgang." },
+        { "title": "Kunstmessen und Previews", "subtitle": "Saubere Dokumentation für VIP Follow ups und Presseanfragen." },
+        { "title": "Nachlässe und Künstlerstudios", "subtitle": "Konsistente Archivaufnahmen und Künstlerkontext in einem Paket." }
+      ],
+      "pricing": {
+        "title": "Collector Sales Kit",
+        "body": "Jede Ausstellung hat eigene Abläufe und Prioritäten.\n\nSchick uns dein Eröffnungsdatum und den Umfang für ein klares Paketangebot.",
+        "cta": "Verfügbarkeit anfragen"
+      }
+    },
+    "funder-sponsor-report-pack": {
+      "title": "Funder & Sponsor Report Pack",
+      "heroCopy": "Nachweise für Förder und Sponsoringberichte.",
+      "detail": "Ein Shooting abgestimmt auf Förder und Sponsoring Anforderungen, mit beschrifteter Auswahl und einem Recap Film.",
+      "socialProof": "Dokumentiert im Silent Green, Liquidrom und VOO Space. Laufende Partnerschaft mit Leonis Works.",
+      "ctaText": "Lass uns dein Funder & Sponsor Report Pack planen.",
+      "footerCtaLabel": "Report Pack anfragen",
+      "galleryTitle": "Was enthalten ist.",
+      "galleryCopy": "Aufgebaut entlang der Berichtsstandards von Stiftungen, Förderern und Sponsoren.",
+      "gallery": [
+        { "title": "Abgestimmtes Briefing", "subtitle": "Shot List direkt ausgerichtet an Förder, Sponsoring und Zugänglichkeitskriterien." },
+        { "title": "Beschriftete Auswahl", "subtitle": "Benannte, betitelte Stills zu Publikumsreichweite, Raum und Programm." },
+        { "title": "Recap Film", "subtitle": "Kompakter Dokumentationsschnitt für Stakeholder Präsentationen und Berichte." },
+        { "title": "Archiv und Presse Delivery", "subtitle": "Sauber benannte Ordner für Sachberichte, Gremien und Pressekits." }
+      ],
+      "extraGalleryCopy": "Für Museen, Kulturinstitutionen und geförderte Programme mit Berichtspflichten.",
+      "extraGallery": [
+        { "title": "Museen und Kunsthallen", "subtitle": "Ausstellungs und Begleitprogramm Dokumentation nach institutionellem Standard." },
+        { "title": "Öffentlich geförderte Projekte", "subtitle": "Klare visuelle Belege für Publikum, Workshops, Talks und Raumwirkung." },
+        { "title": "Stiftungen und Kulturträger", "subtitle": "Archiv Stills und Recap Filme bereit für Jahres und Abschlussberichte." },
+        { "title": "Gesponserte Kulturformate", "subtitle": "Ausgewogene Coverage von Programm, Raum und Partner Sichtbarkeit." }
+      ],
+      "pricing": {
+        "title": "Funder & Sponsor Report Pack",
+        "body": "Berichtsanforderungen unterscheiden sich je nach Fördergeber und Programm.\n\nTeile uns deine Vorgaben und Termine mit, und wir senden ein passendes Angebot.",
+        "cta": "Verfügbarkeit anfragen"
+      }
+    },
+    "case-study-awards-pack": {
+      "title": "Case Study & Awards Pack",
+      "heroCopy": "Case Study fertig zum Projektabschluss.",
+      "detail": "Ein Case Film im Award Format, die besten Stills und ein Kunden Recap.",
+      "socialProof": "Case Study, Awards und Kunden Recap, fertig zum Projektabschluss.",
+      "ctaText": "Lass uns deine nächste Case Study dokumentieren.",
+      "footerCtaLabel": "Case Study & Awards Pack anfragen",
+      "galleryTitle": "Was enthalten ist.",
+      "galleryCopy": "Case Study & Awards Pack für Portfolios, Jurys und Kundenübergabe.",
+      "gallery": [
+        { "title": "Case Film im Award Format", "subtitle": "Präziser Schnitt zu Konzept, räumlicher Umsetzung und Publikumsreaktion." },
+        { "title": "Hero Raumstills", "subtitle": "Hochauflösende Weitwinkel und Detailaufnahmen für Wettbewerbe und Decks." },
+        { "title": "Kunden Recap", "subtitle": "Saubere visuelle Zusammenfassung direkt für Stakeholder zum Projektabschluss." },
+        { "title": "Portfolio fertige Delivery", "subtitle": "Ordner sortiert für Case Studies, Award Einreichungen, Presse und Archiv." }
+      ],
+      "extraGalleryCopy": "Für Ausstellungsstudios, Experience Designer und Agenturen.",
+      "extraGallery": [
+        { "title": "Ausstellungs und Erlebnisstudios", "subtitle": "Fertige Räume vor dem Abbau dokumentiert für Portfolio und Awards." },
+        { "title": "Kreativagenturen", "subtitle": "Case Study Film und Stills bereit für Pitch Decks und Jury Einreichungen." },
+        { "title": "Architektur und Raumgestaltung", "subtitle": "Klare Sichtachsen, Materialien und Besuchermomente in einem Durchgang." },
+        { "title": "Brand Activation Teams", "subtitle": "Stakeholder Recap und Hero Fotografie direkt nach Projektende geliefert." }
+      ],
+      "pricing": {
+        "title": "Case Study & Awards Pack",
+        "body": "Projekte werden nach Zeitplan, Deliverables und Award Deadlines kalkuliert.\n\nSchick uns dein Abschlussdatum und den Umfang für ein klares Angebot.",
+        "cta": "Projektverfügbarkeit anfragen"
+      }
+    }
+  },
   "shared": {
     "whatYouGet": "Was du bekommst",
     "idealFor": "Mit wem wir arbeiten",
