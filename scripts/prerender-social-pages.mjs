@@ -1,4 +1,4 @@
-import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises'
+import { access, copyFile, mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -577,4 +577,37 @@ for (const bundle of [enBundle, deBundle]) {
   })
 }
 
-console.log('Pre-rendered HTML content, metadata, canonical and hreflang tags for all routes (EN/DE).')
+// Every other literal route in App.tsx (landing pages, success pages, legacy
+// client-side redirects) gets the plain SPA shell, so nginx can answer 200 for
+// known routes and a real 404 for everything else (see nginx/default.conf).
+const appSource = await readFile(path.join(repoRoot, 'src/App.tsx'), 'utf8')
+const literalRoutes = [...appSource.matchAll(/<Route\s+path="([^"]+)"/g)]
+  .map((match) => match[1])
+  .filter((routePath) => routePath !== '*' && !routePath.includes(':'))
+let shellCount = 0
+for (const routePath of new Set(literalRoutes)) {
+  const outputDir = routePath === '/' ? distDir : path.join(distDir, routePath.replace(/^\//, ''))
+  const outputFile = path.join(outputDir, 'index.html')
+  try {
+    await access(outputFile)
+    continue
+  } catch {
+    // not pre-rendered above: write the shell
+  }
+  await mkdir(outputDir, { recursive: true })
+  await writeFile(outputFile, baseHtml, 'utf8')
+  shellCount += 1
+}
+
+// Unknown URLs: nginx serves this with status 404. Same SPA shell, so the app
+// still renders its NotFound page in the normal layout, plus noindex for
+// crawlers that read the raw HTML.
+const notFoundHtml = baseHtml
+  .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(enBundle.common.meta.notFound.title)}</title>`)
+  .replace(/\s*<link rel="canonical"[^>]*>/g, '')
+  .replace(/\s*<link rel="alternate" hreflang="[^"]*"[^>]*>/g, '')
+  .replace('</head>', '  <meta name="robots" content="noindex">\n  </head>')
+if (!notFoundHtml.includes('name="robots"')) throw new Error('404.html: failed to inject robots noindex')
+await writeFile(path.join(distDir, '404.html'), notFoundHtml, 'utf8')
+
+console.log(`Pre-rendered HTML content, metadata, canonical and hreflang tags for all routes (EN/DE); ${shellCount} SPA shell routes; 404.html.`)

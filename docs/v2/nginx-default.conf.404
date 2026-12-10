@@ -1,0 +1,81 @@
+server {
+  absolute_redirect off;
+  listen 80 default_server;
+  server_name expose-u.com _;
+
+  root /usr/share/nginx/html;
+  index index.html;
+  add_header X-Content-Type-Options "nosniff" always;
+  add_header X-Frame-Options "SAMEORIGIN" always;
+  add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+  add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+  add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
+  location = /performances        { return 301 https://expose-u.com/services/concerts-events; }
+  location = /performance         { return 301 https://expose-u.com/services/concerts-events; }
+  location = /fashion-shows       { return 301 https://expose-u.com/services/brand-agency; }
+  location = /fashion-show        { return 301 https://expose-u.com/services/brand-agency; }
+  location = /documentations      { return 301 https://expose-u.com/services/exhibition-gallery; }
+  location = /documentation       { return 301 https://expose-u.com/services/exhibition-gallery; }
+  location = /exhibitions         { return 301 https://expose-u.com/services/exhibition-gallery; }
+  location = /atmospheric-films   { return 301 https://expose-u.com/services/concerts-events; }
+  location = /atmospheric         { return 301 https://expose-u.com/services/concerts-events; }
+  location = /gallery-stories     { return 301 https://expose-u.com/services/exhibition-gallery; }
+  location = /artist-sessions     { return 301 https://expose-u.com/services/artist-sessions; }
+
+  # Consent page needs geolocation for the auto-captured location on each
+  # signature; every other route keeps it denied via the server-level header.
+  # Uses alias (not try_files) so nginx serves index.html directly without an
+  # internal redirect — try_files' fallback re-runs location matching on the
+  # new URI, which would land in `location /` and lose these headers.
+  # default_type is required because nginx picks MIME type from the request
+  # URI's extension (/consent has none), not the aliased file's extension.
+  location = /consent {
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=(self)" always;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header Cache-Control "no-cache" always;
+    default_type text/html;
+    alias /usr/share/nginx/html/index.html;
+  }
+
+  # index.html must always revalidate: asset filenames are content-hashed
+  # per build, so a stale cached index.html can reference JS/CSS/font URLs
+  # that no longer exist after the next deploy overwrites dist/assets/.
+  # Unknown URLs get a real 404: every known route has its own index.html in
+  # dist/ (scripts/prerender-social-pages.mjs writes one per literal route in
+  # src/App.tsx), and 404.html is the same SPA shell with noindex, so the app
+  # still renders its NotFound page in the normal layout.
+  location / {
+    add_header Cache-Control "no-cache" always;
+    try_files $uri $uri/index.html =404;
+    error_page 404 /404.html;
+  }
+
+  # Routes with a URL parameter can't be listed as files: keep the SPA
+  # fallback here (the app sets noindex itself if the parameter is invalid).
+  location ~ ^/(de/)?(projects|pricing-request)/ {
+    add_header Cache-Control "no-cache" always;
+    try_files $uri $uri/index.html /index.html;
+  }
+
+  location = /404.html {
+    internal;
+    add_header Cache-Control "no-cache" always;
+  }
+
+  location /assets/ {
+    try_files $uri =404;
+    expires 30d;
+    add_header Cache-Control "public, max-age=2592000, immutable";
+  }
+}
+
+
+server {
+  listen 80;
+  server_name www.expose-u.com;
+  return 301 https://expose-u.com$request_uri;
+}

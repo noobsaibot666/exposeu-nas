@@ -3,7 +3,6 @@ import { useEffect, useRef, type RefObject } from 'react'
 const GA_ID = import.meta.env.VITE_GA_MEASUREMENT_ID
 const META_PIXEL_ID = import.meta.env.VITE_META_PIXEL_ID
 const CLARITY_ID = import.meta.env.VITE_CLARITY_ID || 'vlupnuzyk8'
-const ADSENSE_CLIENT_ID = 'ca-pub-8205854545246075'
 
 type Primitive = string | number | boolean | undefined | null
 export type AnalyticsParams = Record<string, Primitive>
@@ -41,17 +40,16 @@ let consentVendorsStarted = false
 let lastPageViewPath: string | null = null
 let lastMetaPageViewPath: string | null = null
 
-function appendVendorScript(id: string, src: string, crossOrigin?: string) {
+function appendVendorScript(id: string, src: string) {
   if (document.getElementById(id)) return
   const script = document.createElement('script')
   script.id = id
   script.async = true
   script.src = src
-  if (crossOrigin) script.crossOrigin = crossOrigin
   document.head.appendChild(script)
 }
 
-/** Bootstrap optional analytics and advertising vendors after affirmative consent. */
+/** Bootstrap optional analytics vendors (GA4, Meta Pixel, Clarity) after affirmative consent. */
 export const initializeAnalyticsVendors = () => {
   if (typeof window === 'undefined' || !hasAnalyticsConsent() || consentVendorsStarted) return
   consentVendorsStarted = true
@@ -122,12 +120,6 @@ export const initializeAnalyticsVendors = () => {
     }
     appendVendorScript('vendor-clarity', `https://www.clarity.ms/tag/${encodeURIComponent(CLARITY_ID)}`)
   }
-
-  appendVendorScript(
-    'vendor-adsense',
-    `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(ADSENSE_CLIENT_ID)}`,
-    'anonymous',
-  )
 }
 
 const isTruthyConsentValue = (value: string | null | undefined) => {
