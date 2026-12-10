@@ -337,7 +337,7 @@ All marked "TEST — please ignore (QA 2026-11-16)"; the test rows were deleted 
 
 ### Owner decisions 2026-11-16
 
-- **V2-001 AdSense:** keep it grouped with the analytics "Accept". Closed.
+- **V2-001 AdSense:** keep it grouped with the analytics "Accept". Closed. *Superseded 2026-12-10: AdSense removed from `analytics.ts`; GA4, Meta Pixel and Clarity are the only vendors after Accept.*
 - **V2-018 Signature:** keep drawing-only; no alternative will be built. Closed.
 - **V2-016 Photo-consent data:** handled manually. The owner exports signatures per project and stores them in their own folders, so no automatic retention job is planned. Closed.
 - **Pricing:** parked for a later phase; everything open is in [pricing/README.md](./pricing/README.md).

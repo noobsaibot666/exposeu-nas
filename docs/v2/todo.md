@@ -25,7 +25,7 @@ Deployed, and the owner confirmed "all pass". Production re-verified by Claude: 
 
 - **Contact delivery:** both email acceptance and a saved Supabase record are required before showing success. If email was accepted but saving failed, the form explains not to resubmit and includes a reference ID.
 - **Link previews:** per-page previews for the homepage, portfolio, four service pages and all project pages in EN/DE. Build emits static metadata pages; deployment and social debugger review remain above.
-- **AdSense:** keeps sharing the analytics "Accept".
+- **AdSense:** keeps sharing the analytics "Accept". *Superseded 2026-12-10: AdSense removed entirely (no ad slots on the site).*
 - **Signature:** stays drawing-only; no alternate method for now.
 - **Photo-consent data:** handled manually; export signatures per project and store them in the project folders.
 
